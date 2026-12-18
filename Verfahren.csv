@@ -7,8 +7,8 @@
 6;2;Mineralisierung;;;Verfahren;#B5E8E5;#02AFA9;;;;
 7;3;Absorption;;;Verfahren;#B5E8E5;#02AFA9;Viele Absorptionsmaterialien sind gekühlte Flüssigkeiten, in denen sich CO2 unter Druck löst. Zur Rückgewinnung wird der Druck reduziert und sie werden erhitzt. Dabei kommt es zu Verlusten an Lösungsmitteln, was die Zahl der möglichen Zyklen beschränkt. Diese Methoden werden industriell für die Abgasreinigung bei Verbrennungsprozessen eingesetzt, da sie auch andere Schadstoffe abfangen. Als Mittel zur Gewinnung von CO2 zur Weiternutzung sind sie wegen des Lösungsmittelverbrauchs weniger geeignet.  ;;;
 8;3;Adsorption;;;Verfahren;#B5E8E5;#02AFA9;;;;
-9;3;Phasenübergang;;;Verfahren;#B5E8E5;#02AFA9;;;;
-10;3;Membrantrennung;;;Verfahren;#B5E8E5;#02AFA9;;;;
+9;3;Phasen- übergang;;;Verfahren;#B5E8E5;#02AFA9;;;;
+10;3;Membran- trennung;;;Verfahren;#B5E8E5;#02AFA9;;;;
 11;4;Photoautotroph;;;Verfahren;#B5E8E5;#02AFA9;;;;
 12;4;Chemoautotroph;;;Verfahren;#B5E8E5;#02AFA9;;;;
 13;4;Enzymatisch;;;Verfahren;#B5E8E5;#02AFA9;;;;
