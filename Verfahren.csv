@@ -3,12 +3,12 @@
 2;1;Chemische Verfahren;;;Überbegriff;#C2D0EB;#0075BF;;;;
 3;1;Physikalische Verfahren;;;Überbegriff;#C2D0EB;#0075BF;Es gibt verschiedenen physikalische Methoden zur CO2 Abscheidung. Ihnen gemeinsam ist, dass keine chemischen Bindungen gebildet werden, sondern die Trennung durch spezifische Adsorption an Oberflächen, durch Phasenübergänge, unterschiedliche Gaslöslichkeiten oder unterschiedliche Diffusionsgeschwindigkeiten erfolgt. Der Nachteil der Verfahren ist, dass sie eine höhere Konzentration an CO2 im Abgas voraussetzen und weniger spezifisch arbeiten. Der Vorteil ist, dass das Kohlendioxid ohne grosse Energieaufwand wieder freigesetzt werden kann. ;;;
 4;1;Biotechnologische Verfahren;;;Überbegriff;#C2D0EB;#0075BF;;;;
-5;2;Abscheidung in organischen Lösungsmitteln;;;Verfahren;#B5E8E5;#02AFA9;;;;
-6;2;Abscheidung durch Mineralisierung;;;Verfahren;#B5E8E5;#02AFA9;;;;
+5;2;organische Lösungsmittel;;;Verfahren;#B5E8E5;#02AFA9;;;;
+6;2;Mineralisierung;;;Verfahren;#B5E8E5;#02AFA9;;;;
 7;3;Absorption;;;Verfahren;#B5E8E5;#02AFA9;Viele Absorptionsmaterialien sind gekühlte Flüssigkeiten, in denen sich CO2 unter Druck löst. Zur Rückgewinnung wird der Druck reduziert und sie werden erhitzt. Dabei kommt es zu Verlusten an Lösungsmitteln, was die Zahl der möglichen Zyklen beschränkt. Diese Methoden werden industriell für die Abgasreinigung bei Verbrennungsprozessen eingesetzt, da sie auch andere Schadstoffe abfangen. Als Mittel zur Gewinnung von CO2 zur Weiternutzung sind sie wegen des Lösungsmittelverbrauchs weniger geeignet.  ;;;
 8;3;Adsorption;;;Verfahren;#B5E8E5;#02AFA9;;;;
 9;3;Phasenübergang;;;Verfahren;#B5E8E5;#02AFA9;;;;
 10;3;Membrantrennung;;;Verfahren;#B5E8E5;#02AFA9;;;;
-11;4;Photoautotrophe CO2-Abscheidung;;;Verfahren;#B5E8E5;#02AFA9;;;;
-12;4;Chemoautotrophe CO2-Abscheidung;;;Verfahren;#B5E8E5;#02AFA9;;;;
-13;4;Enzymatische Verfahren;;;Verfahren;#B5E8E5;#02AFA9;;;;
+11;4;Photoautotroph;;;Verfahren;#B5E8E5;#02AFA9;;;;
+12;4;Chemoautotroph;;;Verfahren;#B5E8E5;#02AFA9;;;;
+13;4;Enzymatisch;;;Verfahren;#B5E8E5;#02AFA9;;;;
